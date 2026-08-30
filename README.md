@@ -19,9 +19,7 @@ This project implements a regression model to predict car prices based on vehicl
 
 ```
 A1-assignment/
-├── A1-CarPricePrediction.ipynb       # Main analysis and model development
-├── Assignment.ipynb                   # Additional analysis notebook
-├── Assignment_new.ipynb               # Updated analysis notebook
+├── Assignment.ipynb                   # Main Analysis notebook
 ├── Cars.csv                           # Source dataset
 ├── app/
 │   ├── app.py                         # Application entry point
@@ -97,7 +95,7 @@ docker run -p 8050:8050 car-price-predictor
 
 Open and execute the Jupyter notebooks for analysis and model training:
 ```bash
-jupyter notebook A1-CarPricePrediction.ipynb
+jupyter notebook Assignment.ipynb
 ```
 
 ## Model Information
